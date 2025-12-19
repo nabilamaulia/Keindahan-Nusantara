@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kontak Kami</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+    <nav class="navbar">
+        <h1>Keindahan Nusantara</h1>
+        <ul>
+            <li><a href="index.html">Beranda</a></li>
+            <li><a href="budaya.html">Budaya</a></li>
+            <li><a href="kuliner.html">Kuliner</a></li>
+            <li><a href="kontak.html" class="active">Kontak</a></li>
+        </ul>
+    </nav>
+
+    <section class="page-header">
+        <h2>Hubungi Kami</h2>
+        <p>Kirimkan pesan atau saranmu tentang keindahan Indonesia</p>
+    </section>
+
+    <section class="contact-form">
+        <form onsubmit="return validateForm()">
+            <label>Nama:</label>
+            <input type="text" id="nama" placeholder="Masukkan nama anda">
+
+            <label>Email:</label>
+            <input type="email" id="email" placeholder="Masukkan email anda">
+
+            <label>Pesan:</label>
+            <textarea id="pesan" placeholder="Tulis pesan anda di sini..."></textarea>
+
+            <button type="submit">Kirim</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Keindahan Nusantara | Hubungi Kami</p>
+    </footer>
+</body>
+</html>

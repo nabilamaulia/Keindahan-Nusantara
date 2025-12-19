@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Keindahan Nusantara </title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+
+    <style>
+        .preview {
+            display: flex;
+            flex-direction: row;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap; 
+            padding: 20px;
+        }
+
+        .card {
+            width: 300px;
+            border: 1px solid #ccc;
+            padding: 10px;
+            background-color: #fff;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+
+        .card img {
+            width: 100%;
+            height: auto;
+        }
+    </style>
+</head>
+<body>
+    <audio autoplay loop>
+        <source src="audio/backsound.mp3" type="audio/mpeg">
+    </audio>
+
+    <header class="hero">
+        <nav class="navbar">
+            <h1>Keindahan Nusantara</h1>
+            <ul>
+                <li><a href="index.html" class="active">Beranda</a></li>
+                <li><a href="budaya.html">Budaya</a></li>
+                <li><a href="kuliner.html">Kuliner</a></li>
+                <li><a href="alam.html">alam</a></li>
+                <li><a href="kontak.html">kontak</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="content" class="intro">
+        <h2>Selamat Datang di Keindahan Nusantara</h2>
+        <p>Website ini menampilkan pesona alam, kekayaan budaya, dan kuliner khas dari berbagai daerah di Indonesia. Yuk, jelajahi dan cintai keindahan tanah air kita!</p>
+    </section>
+
+    <section class="preview">
+        <div class="card">
+            <img src="alam.jpg" alt="Alam">
+            <h3>Pesona Alam</h3>
+            <p>Gunung, pantai, dan hutan yang menawan.</p>
+            <a href="alam.html">Lihat Selengkapnya</a>
+        </div>
+
+        <div class="card">
+            <img src="Kebudayaan.jpg" alt="Budaya">
+            <h3>Warisan Budaya</h3>
+            <p>Tarian, pakaian adat, dan tradisi yang beragam.</p>
+            <a href="budaya.html">Lihat Selengkapnya</a>
+        </div>
+
+        <div class="card">
+            <img src="kuliner.jpg" alt="Kuliner">
+            <h3>Kuliner Nusantara</h3>
+            <p>Cita rasa khas dari berbagai daerah.</p>
+            <a href="kuliner.html">Lihat Selengkapnya</a>
+        </div>
+    </section>
+
+    <section class="video-section">
+        <h2>Video Pesona Alam Indonesia</h2>
+         <iframe width="560" height="315" src="https://www.youtube.com/embed/KidLdBo49Ds?si=XqFSX5DF5TKYVFZa" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Keindahan Nusantara | Dibuat oleh Nabila Maulia</p>
+    </footer>
+    
+</body>
+</html>
